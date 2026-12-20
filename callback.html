@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TikTok OAuth Callback</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;line-height:1.6">
+  <h1>TikTok OAuth Callback</h1>
+  <p id="status">Đang đọc mã xác thực...</p>
+  <pre id="code" style="background:#f4f4f4;padding:12px;border-radius:8px;overflow:auto"></pre>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const code = params.get("code");
+    const err = params.get("error");
+    if (code) {
+      document.getElementById("status").textContent = "Xác thực thành công! Copy toàn bộ link trên thanh địa chỉ (hoặc mã bên dưới) gửi vào terminal:";
+      document.getElementById("code").textContent = code;
+    } else {
+      document.getElementById("status").textContent = err ? ("Lỗi: " + err) : "Không tìm thấy mã code trong URL.";
+    }
+  </script>
+</body>
+</html>
