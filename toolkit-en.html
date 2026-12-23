@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Station — Free AI Stack &amp; Prompt Vault</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#070d1a;color:#f8fafc;line-height:1.55;padding:24px 16px 56px}
+  .wrap{max-width:680px;margin:0 auto}
+  .hero{text-align:center;padding:20px 12px 28px}
+  .badge{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(0,229,255,.15);border:1px solid #00e5ff;color:#00e5ff;font-size:13px;font-weight:800;letter-spacing:1px}
+  h1{font-size:28px;margin:14px 0 8px}
+  .sub{color:#94a3b8;font-size:15px}
+  h2{font-size:18px;color:#facc15;margin:28px 0 12px;text-transform:uppercase;letter-spacing:.6px}
+  .grid{display:grid;gap:12px}
+  .card{background:#0f172a;border:1px solid rgba(148,163,184,.2);border-radius:16px;padding:16px}
+  .tool{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;color:inherit;transition:border-color .15s}
+  .tool:hover{border-color:#00e5ff}
+  .tname{font-weight:800;font-size:16px}
+  .tdesc{font-size:13px;color:#94a3b8;margin-top:2px}
+  .go{padding:8px 14px;border-radius:10px;background:#00e5ff;color:#061320;font-weight:800;font-size:13px;white-space:nowrap}
+  .ptitle{font-weight:800;font-size:15px;margin-bottom:8px;color:#38bdf8}
+  pre{white-space:pre-wrap;font-family:inherit;font-size:14px;background:#020617;padding:12px;border-radius:10px;color:#e2e8f0;margin-bottom:10px}
+  button{cursor:pointer;border:0;border-radius:10px;padding:9px 14px;font-weight:800;font-size:13px;background:#10b981;color:#04150e}
+  .pro{background:linear-gradient(135deg,rgba(16,185,129,.18),rgba(250,204,21,.14));border:1px solid #facc15;text-align:center;margin-top:28px}
+  .pro a{display:inline-block;margin-top:12px;padding:12px 22px;border-radius:12px;background:#facc15;color:#070d1a;font-weight:900;text-decoration:none}
+  footer{text-align:center;margin-top:32px;font-size:13px;color:#64748b}
+  footer a{color:#94a3b8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span class="badge">AI STATION • @AISTATIONVN</span>
+    <h1>Free AI Stack &amp; 1-Click Prompt Vault</h1>
+    <p class="sub">Copy battle-tested prompts in 1 click and grab the free AI tools featured on AI Station.</p>
+  </div>
+
+  <h2>1. Free AI Tools Replacing Paid Apps</h2>
+  <div class="grid">
+    <a class="card tool" data-aff="GAMMA" href="https://gamma.app" target="_blank" rel="noopener"><div><div class="tname">Gamma AI — 60-Second Slide Decks</div><div class="tdesc">Type one sentence and export a complete PowerPoint (.pptx) for free.</div></div><span class="go">Try Free</span></a>
+    <a class="card tool" data-aff="ELEVENLABS" href="https://elevenlabs.io" target="_blank" rel="noopener"><div><div class="tname">ElevenLabs — Studio AI Voice &amp; Dubbing</div><div class="tdesc">Lifelike narration and video dubbing across 30+ languages.</div></div><span class="go">Try Free</span></a>
+    <a class="card tool" data-aff="NOTEBOOKLM" href="https://notebooklm.google.com" target="_blank" rel="noopener"><div><div class="tname">Google NotebookLM — 50 PDFs to Podcast</div><div class="tdesc">Cited answers with zero hallucinations plus interactive audio deep dives.</div></div><span class="go">Try Free</span></a>
+    <a class="card tool" data-aff="NOTION" href="https://www.notion.so" target="_blank" rel="noopener"><div><div class="tname">Notion — Prompt &amp; Workflow OS</div><div class="tdesc">Save Custom Instructions, prompt libraries, and daily projects in one workspace.</div></div><span class="go">Try Free</span></a>
+    <a class="card tool" data-aff="CLEANUP" href="https://cleanup.pictures" target="_blank" rel="noopener"><div><div class="tname">Cleanup.pictures — Remove Unwanted Objects</div><div class="tdesc">Erase photobombers or clutter from photos in 5 seconds right in browser.</div></div><span class="go">Try Free</span></a>
+    <a class="card tool" data-aff="PHOTOROOM" href="https://www.photoroom.com" target="_blank" rel="noopener"><div><div class="tname">Photoroom — Instant Studio Product Shots</div><div class="tdesc">Turn phone snapshots into commercial studio product photos in 15s.</div></div><span class="go">Try Free</span></a>
+  </div>
+
+  <h2>2. 5 High-Impact Prompts (1-Click Copy)</h2>
+  <div class="grid">
+    <div class="card"><div class="ptitle">1) Custom Instructions (Zero Fluff Forever)</div><pre>Be direct, practical, and skip generic intros or pleasantries. Use crisp bullet points, concrete real-world examples, and end every answer with the top 3 concrete next actions.</pre><button onclick="cp(this)">Copy Prompt</button></div>
+    <div class="card"><div class="ptitle">2) The 9.5/10 Self-Critique Loop</div><pre>Act as a ruthless editor. Identify the 3 weakest parts of your previous draft (vague claims, missing numbers, or filler), then rewrite the entire response to score 9.5/10.</pre><button onclick="cp(this)">Copy Prompt</button></div>
+    <div class="card"><div class="ptitle">3) 4-Step Master Prompt Formula</div><pre>Act as a [senior specialist in X]. Context: [my situation]. Task: [exact deliverable]. Output format: concise table or checklist with zero filler and measurable metrics.</pre><button onclick="cp(this)">Copy Prompt</button></div>
+    <div class="card"><div class="ptitle">4) Paper Table Photo → Excel (.xlsx)</div><pre>Extract every row and column from this photo into a clean downloadable Excel (.xlsx) spreadsheet, format all currency values consistently, and add an automatic SUM total row.</pre><button onclick="cp(this)">Copy Prompt</button></div>
+    <div class="card"><div class="ptitle">5) ATS Resume Bullet Rewriter</div><pre>Compare my resume against this job description. List the top missing ATS keywords, then rewrite 5 bullet points using [Strong Action Verb + Measurable Metric + Tool/Outcome].</pre><button onclick="cp(this)">Copy Prompt</button></div>
+  </div>
+
+  <div class="card pro">
+    <div class="tname">50 Battle-Tested AI Prompts &amp; Workflows Pack</div>
+    <p class="tdesc" style="margin-top:6px">Save 10+ hours/week on writing, spreadsheets, research, and side hustles.</p>
+    <a data-aff="PRO_PACK_EN" href="https://www.youtube.com/@aistationvn?sub_confirmation=1" target="_blank" rel="noopener">Get Early Access</a>
+  </div>
+
+  <footer><a href="./toolkit.html">Phiên bản Tiếng Việt (Trạm AI)</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms</a></footer>
+</div>
+<script>
+fetch('./links.json').then(r=>r.json()).then(m=>{
+  document.querySelectorAll('[data-aff]').forEach(a=>{if(m[a.dataset.aff])a.href=m[a.dataset.aff]});
+}).catch(()=>{});
+function cp(btn){
+  navigator.clipboard.writeText(btn.previousElementSibling.textContent);
+  btn.textContent='Copied ✓';setTimeout(()=>btn.textContent='Copy Prompt',1800);
+}
+</script>
+</body>
+</html>
